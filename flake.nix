@@ -13,7 +13,7 @@
       perSystem = { pkgs, system, ... }:
         let
           opencodeVersion = "1.19.6";
-          opencode2Version = "2.5.1";
+          opencode2Version = "2.6.0";
 
           architectures = {
             "x86_64-linux" = "linux-x64";
@@ -28,10 +28,10 @@
             "opencode-darwin-x64-version" = "1.19.6";
             "opencode-linux-arm64-version" = "1.19.6";
             "opencode-linux-x64-version" = "1.19.6";
-            "opencode2-darwin-arm64-version" = "2.5.1";
-            "opencode2-darwin-x64-version" = "2.5.1";
-            "opencode2-linux-arm64-version" = "2.5.1";
-            "opencode2-linux-x64-version" = "2.5.1";
+            "opencode2-darwin-arm64-version" = "2.6.0";
+            "opencode2-darwin-x64-version" = "2.6.0";
+            "opencode2-linux-arm64-version" = "2.6.0";
+            "opencode2-linux-x64-version" = "2.6.0";
           };
 
           checksums = {
@@ -40,11 +40,11 @@
             "opencode-darwin-x64" = "0gnzcj8n73fs4wjfxrmiy5nacsj7vwk9c7mi634cpsl9xrzs6y72";
             "opencode-linux-arm64" = "1qrjh8cyw9556xip726haiph40i9fnvlcbkfjqmxgpd28yzir4x5";
             "opencode-linux-x64" = "1zr12dvxm25l236k39bizqmj0sy56riv5f9m1qwn2gn64yl7p3rp";
-            "opencode2-root" = "1cip6fkmddgpsvx3ni8igjdbkdxm4b9idjrchhcfq1c85k985vn2";
-            "opencode2-darwin-arm64" = "0izaf0q1f6fyxp9819scmj8m0x2sl4gw12wvdw7cwdrbjbpvmipy";
-            "opencode2-darwin-x64" = "0vf8dx21cnfksb3r4vqxsj1i8vifsgb8irpb8f3k7m6sbzrm6g4j";
-            "opencode2-linux-arm64" = "053v410zn0birq4fplil7m9my9r4xaw7my8f4xamvclyacji9m69";
-            "opencode2-linux-x64" = "027397w4h47hxnqhisadyad9fn5k2vck19h46kzb4c8l58kx468n";
+            "opencode2-root" = "1lz7rga9rh6whhfn98wi33ncvdiz4dp8ygr3xrfvppgndzzrqmrr";
+            "opencode2-darwin-arm64" = "1rvkv6w8677sgymn5s1nx7n1y5965zry43pmij9v1ib8zacbw2m8";
+            "opencode2-darwin-x64" = "175mwqj787hwy7d81549v1ayx2qvnb9vrdd20am4iasybsn2fzjg";
+            "opencode2-linux-arm64" = "0lnn7qvhczd59qc9jgs72ia0vf1z09a4ljfyzhl4hm0sa6vwk3s9";
+            "opencode2-linux-x64" = "1f7hn6jdl907js5cwdbdm47hyv685q2hdkhdfisyb0kacvvglb8k";
           };
 
           mkOpencode =
